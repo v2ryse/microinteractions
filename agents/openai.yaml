@@ -1,0 +1,4 @@
+interface:
+  display_name: "microinteractions"
+  short_description: "Add subtle interaction feedback to Figma web builds"
+  default_prompt: "Use $microinteractions to build this Figma design with responsive hover, press, and keyboard feedback."
